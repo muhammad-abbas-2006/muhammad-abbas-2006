@@ -12,23 +12,38 @@
 
 ### 🔗 Connect with Me
 
-<p align="left" style="display:flex; gap:50px; align-items:center;">
+<p align="left">
+<b>Frontend:</b> <br>
 
-<a href="https://linkedin.com/in/muhammad-abbas-2006" target="_blank">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" width="35" height="35" style="color:#0A66C2;">
-</a>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="40" height="40" style="margin:10px"/>
 
-<a href="https://facebook.com/muhammad.abbas.2006" target="_blank">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg" width="35" height="35" style="color:#1877F2;">
-</a>
+</p>
 
-<a href="https://youtube.com/@muhammadabbas" target="_blank">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" width="35" height="35" style="color:#FF0000;">
-</a>
+<p align="left">
+<b>Backend:</b> <br>
 
-<a href="https://github.com/muhammad-abbas-2006" target="_blank">
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" width="35" height="35" style="color:#181717;">
-</a>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/graphql.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original-wordmark.svg" width="40" height="40" style="margin:10px"/>
+
+</p>
+
+<p align="left">
+<b>Tools & Cloud:</b> <br>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" width="40" height="40" style="margin:10px"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40" style="margin:10px"/>
 
 </p>
 ---
