@@ -14,7 +14,7 @@
 - 🌱 I’m currently learning **Advanced MongoDB, Node.js & Cloud Deployment**  
 - 💬 Ask me about **React.js, Node.js, Express.js, MongoDB, JavaScript**  
 - 📫 Reach me at **[muhammadabuabbas907@gmail.com](mailto:muhammadabuabbas907@gmail.com)**  
-- 🌐 My projects: [muhammadabbas.info.netlify.app](https://muhammadabbas.info.netlify.app)  
+- 🌐 My Portfolio: [muhammadabbas-dev.netlify.app](https://muhammadabbas-dev.netlify.app/)  
 
 ---
 
