@@ -1,17 +1,9 @@
 <h1 align="center">Hi 👋, I'm Muhammad Abbas</h1>
 <h3 align="center">A passionate <strong>MERN Stack Developer</strong> & AI Enthusiast from Pakistan</h3>
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=muhammad-abbas-2006&theme=onedark&margin-w=15&margin-h=15" alt="Trophies"/>
-  </a>
-</p>
-
----
-
 ### 👨‍💻 About Me
-- 🔭 I’m currently working on **Artificial Intelligence Projects**  
-- 🌱 I’m currently learning **Advanced MongoDB, Node.js & Cloud Deployment**  
+- 🔭 I’m currently working on **Artificial Intelligence Projects**
+- 🌱 I’m currently learning **Advanced MongoDB, Node.js & Cloud Deployment**
 - 💬 Ask me about **React.js, Node.js, Express.js, MongoDB, JavaScript**  
 - 📫 Reach me at **[muhammadabuabbas907@gmail.com](mailto:muhammadabuabbas907@gmail.com)**  
 - 🌐 My Portfolio: [muhammadabbas-dev.netlify.app](https://muhammadabbas-dev.netlify.app/)  
@@ -20,22 +12,22 @@
 
 ### 🔗 Connect with Me
 
-<p align="left" style="display:flex; gap:20px; align-items:center;">
+<p align="left" style="display:flex; gap:50px; align-items:center;">
 
 <a href="https://linkedin.com/in/muhammad-abbas-2006" target="_blank">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" width="35" height="35" style="filter: invert(35%) sepia(98%) saturate(1000%) hue-rotate(180deg);">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" width="35" height="35" style="color:#0A66C2;">
 </a>
 
 <a href="https://facebook.com/muhammad.abbas.2006" target="_blank">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" width="35" height="35" style="filter: invert(36%) sepia(88%) saturate(900%) hue-rotate(190deg);">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg" width="35" height="35" style="color:#1877F2;">
 </a>
 
 <a href="https://youtube.com/@muhammadabbas" target="_blank">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" width="35" height="35" style="filter: invert(15%) sepia(98%) saturate(7000%) hue-rotate(0deg);">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" width="35" height="35" style="color:#FF0000;">
 </a>
 
 <a href="https://github.com/muhammad-abbas-2006" target="_blank">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" width="35" height="35">
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" width="35" height="35" style="color:#181717;">
 </a>
 
 </p>
