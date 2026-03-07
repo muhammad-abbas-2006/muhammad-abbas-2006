@@ -15,7 +15,7 @@
 ### 🔗 Connect with Me
 
 <p align="left" style="display:flex; flex-wrap:wrap; gap:15px;">
-<b style="width:100%">Frontend:</b>
+<b style="width:100%">Frontend:
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="50" height="50"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="50" height="50"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="50" height="50"/>
