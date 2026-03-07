@@ -19,13 +19,26 @@
 ---
 
 ### 🔗 Connect with Me
-<p align="left">
-  <a href="https://linkedin.com/in/muhammad-abbas-2006" target="_blank"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" width="30" height="30"/></a>
-  <a href="https://facebook.com/muhammad.abbas.2006" target="_blank"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook" width="30" height="30"/></a>
-  <a href="https://youtube.com/@muhammadabbas" target="_blank"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube" width="30" height="30"/></a>
-  <a href="https://github.com/muhammad-abbas-2006" target="_blank"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub" width="30" height="30"/></a>
-</p>
 
+<p align="left" style="display:flex; gap:20px; align-items:center;">
+
+<a href="https://linkedin.com/in/muhammad-abbas-2006" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" width="35" height="35" style="filter: invert(35%) sepia(98%) saturate(1000%) hue-rotate(180deg);">
+</a>
+
+<a href="https://facebook.com/muhammad.abbas.2006" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" width="35" height="35" style="filter: invert(36%) sepia(88%) saturate(900%) hue-rotate(190deg);">
+</a>
+
+<a href="https://youtube.com/@muhammadabbas" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" width="35" height="35" style="filter: invert(15%) sepia(98%) saturate(7000%) hue-rotate(0deg);">
+</a>
+
+<a href="https://github.com/muhammad-abbas-2006" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" width="35" height="35">
+</a>
+
+</p>
 ---
 
 ### 🛠️ My Skills
